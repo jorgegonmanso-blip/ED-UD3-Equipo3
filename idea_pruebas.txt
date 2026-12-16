@@ -1,1 +1,2 @@
 "Idea inicial" 
+"Idea de B" 
